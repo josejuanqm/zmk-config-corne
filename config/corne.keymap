@@ -77,7 +77,7 @@
             bindings = <
 &sl 3   &trans  &trans    &kp UP_ARROW  &trans     &trans    &kp CARET       &kp AMPS   &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans  &trans
 &sl 4   &trans  &kp LEFT  &kp DOWN      &kp RIGHT  &trans    &kp MINUS       &kp EQUAL  &kp LBKT              &kp RBKT               &trans  &trans
-&trans  &trans  &trans    &trans        &trans     &trans    &kp UNDERSCORE  &kp PLUS   &kp LBRC              &kp RBRC               &trans  &trans
+&trans  &trans  &trans    &trans        &trans     &trans    &kp UNDERSCORE  &kp PLUS   &kp LBRC              &kp RBRC               &trans  &rgb_ug RGB_ON
                           &trans        &trans     &trans    &trans          &trans     &trans
             >;
         };
